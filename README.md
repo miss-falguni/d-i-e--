@@ -46,8 +46,8 @@ This project implements a machine learning model to predict the likelihood of a 
 1.  Clone the repository:
 
     ```bash
-    git clone [YOUR_REPOSITORY_URL]  # Replace with your actual repository URL
-    cd [YOUR_REPOSITORY_NAME]
+    git clone https://github.com/miss-falguni/d-i-e--.git
+    cd d-i-e--.git
     ```
 
 ### Usage
